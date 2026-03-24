@@ -1,0 +1,10 @@
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\bin\Debug\pr14_2_Storchevaya.exe.config
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\bin\Debug\pr14_2_Storchevaya.exe
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\bin\Debug\pr14_2_Storchevaya.pdb
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\obj\Debug\pr14_2_Storchevaya.csproj.AssemblyReference.cache
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\obj\Debug\pr14_2_Storchevaya.Form1.resources
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\obj\Debug\pr14_2_Storchevaya.Properties.Resources.resources
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\obj\Debug\pr14_2_Storchevaya.csproj.GenerateResource.cache
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\obj\Debug\pr14_2_Storchevaya.csproj.CoreCompileInputs.cache
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\obj\Debug\pr14_2_Storchevaya.exe
+C:\Users\Настюша\Desktop\pr14_2_Storchevaya\pr14_2_Storchevaya\obj\Debug\pr14_2_Storchevaya.pdb
