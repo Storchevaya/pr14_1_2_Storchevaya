@@ -1,0 +1,7 @@
+C:\Users\Настюша\Desktop\pr14_1_Storchevaya\pr14_1_Storchevaya\bin\Debug\pr14_1_Storchevaya.exe.config
+C:\Users\Настюша\Desktop\pr14_1_Storchevaya\pr14_1_Storchevaya\bin\Debug\pr14_1_Storchevaya.exe
+C:\Users\Настюша\Desktop\pr14_1_Storchevaya\pr14_1_Storchevaya\bin\Debug\pr14_1_Storchevaya.pdb
+C:\Users\Настюша\Desktop\pr14_1_Storchevaya\pr14_1_Storchevaya\obj\Debug\pr14_1_Storchevaya.csproj.AssemblyReference.cache
+C:\Users\Настюша\Desktop\pr14_1_Storchevaya\pr14_1_Storchevaya\obj\Debug\pr14_1_Storchevaya.csproj.CoreCompileInputs.cache
+C:\Users\Настюша\Desktop\pr14_1_Storchevaya\pr14_1_Storchevaya\obj\Debug\pr14_1_Storchevaya.exe
+C:\Users\Настюша\Desktop\pr14_1_Storchevaya\pr14_1_Storchevaya\obj\Debug\pr14_1_Storchevaya.pdb
